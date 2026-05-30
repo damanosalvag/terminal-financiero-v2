@@ -1,0 +1,25 @@
+[project]
+name = "worker"
+version = "0.1.0"
+description = "Async background worker for financial data processing"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.28.1",
+    "numpy>=2.4.6",
+    "pandas>=3.0.3",
+    "redis>=8.0.0",
+    "schedule>=1.2.2",
+    "yfinance>=1.4.1",
+]
+
+[dependency-groups]
+dev = [
+    "fakeredis>=2.36.0",
+    "pytest>=9.0.3",
+    "pytest-asyncio>=1.4.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
